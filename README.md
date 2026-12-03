@@ -1,23 +1,12 @@
 <div align="center">
 
-# Pranjal Hiray
-
-**AI/ML Developer · Full-Stack Developer · Data Science Enthusiast**
+<img src="./profile/hero-visual.svg" width="100%" alt="Pranjal Hiray — AI/ML Developer, Full-Stack Developer, and Data Science Enthusiast" />
 
 ![AI, machine learning and computer vision](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=680&lines=Building+intelligent+applications;AI%2FML+%C2%B7+Computer+Vision+%C2%B7+Data+Science;Python+%C2%B7+Java+%C2%B7+Full-Stack+Development)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranjal-hiray/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Pranjalhiray)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:pranjalhiray7@gmail.com)
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch" />
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white" alt="OpenCV" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" />
 
 </div>
 
@@ -41,6 +30,12 @@ I’ve had internship experience with **Mahindra CIE Automotive** and **Siemens*
 
 These technologies appear in my public project code and configuration, or in the industry project experience described on my profile. Listing them reflects hands-on project use, not a claim of equal depth across every tool.
 
+<p align="center">
+  <a href="https://github.com/LelouchFR/skill-icons">
+    <img src="https://go-skill-icons.vercel.app/api/icons?i=python,java,cpp,javascript,typescript,react,tailwindcss,fastapi,flask,spring,pytorch,opencv,scikitlearn,pandas,postgresql,mysql,docker,git&perline=9&titles=true" alt="Icons for core technologies used across my projects" />
+  </a>
+</p>
+
 - **Programming Languages:** Python, Java, C++, JavaScript, TypeScript, SQL; Dart in a Flutter authentication contribution to a forked project. HTML and CSS for web interfaces.
 - **Frontend Development:** React, Vite, Tailwind CSS, Thymeleaf, Flutter, and vanilla HTML/CSS/JavaScript.
 - **Backend Development:** FastAPI, Flask, Spring Boot, and Node.js/Express in a scoped contribution to a fork.
@@ -61,6 +56,8 @@ AI agent design, deeper learning workflows for computer vision, TensorFlow Lite 
 
 ## Featured Projects
 
+<img src="./profile/neuro-lab-visual.svg" width="100%" alt="NEURO/LAB concept illustration — MRI classification, segmentation, and Grad-CAM; not a product screenshot" />
+
 ### 01 · NEURO/LAB — Brain MRI Research Workstation
 
 A research and education prototype for exploring brain-MRI classification and segmentation. It includes a classifier for glioma, meningioma, pituitary and no-tumor categories, a separate segmentation model, Grad-CAM visualizations, and a downloadable summary report. It is **not a clinical diagnostic tool**.
@@ -69,6 +66,8 @@ A research and education prototype for exploring brain-MRI classification and se
 
 [Repository](https://github.com/Pranjalhiray/NEURO-LAB) · [Live demo](https://neurolab-full.onrender.com)
 
+<img src="./profile/teamneotrix-visual.svg" width="100%" alt="TeamNEOTRIX concept illustration — synthetic transaction graph analysis; not a live-chain view or product screenshot" />
+
 ### 02 · Bitcoin Transaction Forensics — TeamNEOTRIX
 
 A Smart India Hackathon 2026 team prototype for investigating **synthetic** Bitcoin transaction and network data. It ingests structured files, builds transaction and wallet graph views, surfaces anomaly signals, and presents investigation leads in a dashboard. It does not monitor the live Bitcoin network; its signals are for investigation support, not proof of illicit activity.
@@ -76,6 +75,8 @@ A Smart India Hackathon 2026 team prototype for investigating **synthetic** Bitc
 **Implemented with:** Python, FastAPI, pandas, NumPy, SciPy, scikit-learn, XGBoost, LightGBM, NetworkX, DuckDB, SHAP, React, TypeScript, Tailwind CSS, Chart.js, Cytoscape.js, and Docker.
 
 [Repository](https://github.com/Pranjalhiray/TeamNEOTRIX) · [Live demo](https://teamneotrix.onrender.com/)
+
+<img src="./profile/zync-visual.svg" width="100%" alt="ZYNC concept illustration — product recommendations and a shopping assistant; not a product screenshot" />
 
 ### 03 · ZYNC — AI-Assisted Ecommerce
 
