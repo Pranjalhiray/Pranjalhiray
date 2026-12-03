@@ -1,129 +1,122 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Pranjal%20Hiray&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20ML%20%7C%20Full-Stack%20%7C%20Embedded%20Systems&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Pranjal%20Hiray&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20ML%20%7C%20Data%20Science%20%7C%20Full-Stack&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
 
-</div>
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+Intelligent+Systems+%F0%9F%A4%96;AI+%2F+ML+%7C+Computer+Vision+%7C+Full-Stack;Interned+%40+Mahindra+CIE+%26+Siemens;Turning+Ideas+into+Real-World+Impact+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+useful+AI+and+ML+projects;Computer+Vision+%7C+Data+Science+%7C+Full-Stack;From+Python+and+Java+to+React+and+the+Edge)](https://git.io/typing-svg)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About Me
 
-> *"I don't just write code — I build systems that think, see, and solve."*
+I'm a **B.Tech Information Technology student** at **NBN Sinhgad Institute of Technology, Pune**, interested in **AI, machine learning, deep learning, and data science**. I enjoy building across the stack: from Python-based data and vision applications to web experiences with React.
 
-I'm a **B.TECH. Information Technology** student at **NBN Sinhgad Institute of Technology, Pune**, driven by a deep curiosity for AI, machine learning, and real-world engineering. I've had the privilege of turning that curiosity into production systems through internships at **Mahindra CIE Automotive** and **Siemens** — two of India's most respected industrial powerhouses.
+I've completed internships with **Mahindra CIE Automotive** and **Siemens**, and worked on an industry **vision-based nut detection system** using computer vision and edge hardware. I'm also a **Core Member of Google Developer Groups (GDG)** and enjoy learning and building with developer communities.
 
-My flagship work — an **AI/ML-based Nut Detection System** deployed on Raspberry Pi — replaced manual quality inspection on a live automotive assembly line and earned **company sponsorship for continued R&D**. This is the kind of impact I chase: intelligent systems that don't just demo well, but actually work in the field.
-
-- 🔭 Currently building: **AI-powered full-stack applications & edge ML systems**
-- 🌱 Exploring: **LLMs, Computer Vision pipelines, and scalable MLOps**
-- 🏆 Published at **IJARSCT International Conference**
-- 🥈 **2nd Prize** at a regional-level hackathon
-- 💬 Ask me about: **Python, Flask, React, OpenCV, TensorFlow Lite, Raspberry Pi**
-- 📍 Based in **Pune, Maharashtra, India**
+- 🔭 Interested in: **AI/ML, data science, computer vision, and full-stack development**
+- 🧰 Main languages: **Python, Java, and C++**
+- 🌐 Web technologies: **React, JavaScript, HTML, CSS, and Tailwind CSS**
+- 📍 Pune, Maharashtra, India
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Skills & Tools
 
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### Web & Backend
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Frameworks & Libraries
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
+### AI, Machine Learning & Data
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-2563EB?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-7C3AED?style=for-the-badge)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge)
+![LightGBM](https://img.shields.io/badge/LightGBM-2E8B57?style=for-the-badge)
 
-### AI / ML
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-0078D4?style=for-the-badge&logo=azureml&logoColor=white)
-![Computer Vision](https://img.shields.io/badge/Computer%20Vision-8A2BE2?style=for-the-badge&logo=opencv&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-4CAF50?style=for-the-badge&logo=spacy&logoColor=white)
-![LLaMA](https://img.shields.io/badge/LLaMA%203.3-FF4500?style=for-the-badge&logo=meta&logoColor=white)
-
-### Tools & Platforms
+### Databases, Hardware & Developer Tools
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GCP](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛍️ ZYNC — AI-Powered Ecommerce Store</h3>
-      <p>India's smartest AI-powered ecommerce platform with 13+ AI features including a personal shopping assistant, style advisor, emotion analyzer, and deal sniper — all powered by <strong>LLaMA 3.3 70B via Groq</strong>.</p>
-      <p><strong>Stack:</strong> React 18 · Flask · PostgreSQL · Scikit-learn · Groq API</p>
-      <p>
-        <a href="https://github.com/Pranjalhiray/ai.store"><img src="https://img.shields.io/badge/Code-0d1117?style=for-the-badge&logo=github"/></a>
-        <a href="https://ai-store-1wcn.onrender.com/"><img src="https://img.shields.io/badge/Live%20Demo-4CAF50?style=for-the-badge&logo=render&logoColor=white"/></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔩 Nut Detection System <em>(Industry)</em></h3>
-      <p>Real-time computer vision quality inspection system deployed on <strong>Raspberry Pi</strong> at Mahindra CIE Automotive's production line. Replaced manual visual checks with a TensorFlow Lite model — <strong>company-sponsored</strong> for further R&D and published at IJARSCT.</p>
-      <p><strong>Stack:</strong> Python · OpenCV · TensorFlow Lite · Raspberry Pi</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🖥️ Automated PCB Defect Detection</h3>
-      <p>Visual inspection system that identifies solder bridges, missing components, and misalignments across multiple PCB types using image preprocessing, contour detection, and a custom classification model.</p>
-      <p><strong>Stack:</strong> Python · OpenCV · Machine Learning</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>✅ Serene — Task Manager</h3>
-      <p>A clean, intuitive task management application designed to help users organize and track their work efficiently.</p>
-      <p><strong>Stack:</strong> HTML · CSS · JavaScript</p>
-      <p>
-        <a href="https://github.com/Pranjalhiray/Serene"><img src="https://img.shields.io/badge/Code-0d1117?style=for-the-badge&logo=github"/></a>
-      </p>
-    </td>
-  </tr>
-</table>
+### 🔩 Vision-Based Nut Detection System · Industry Project
+
+Computer-vision system developed for industrial nut detection and quality inspection. It uses a camera, image processing, and edge hardware to identify objects in real time.
+
+**Stack:** Python · OpenCV · TensorFlow Lite · Raspberry Pi
+
+### 🔍 AI-Powered Bitcoin Transaction Forensics · TeamNEOTRIX
+
+Team project for **Smart India Hackathon 2026**: an investigation dashboard that analyzes synthetic transaction and network data with graph analysis, anomaly signals, and machine-learning models. Includes a React dashboard and FastAPI service.
+
+**Stack:** Python · FastAPI · React · TypeScript · Tailwind CSS · scikit-learn · NetworkX · Docker
+
+[![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pranjalhiray/TeamNEOTRIX) · [![Live Demo](https://img.shields.io/badge/Live_Demo-4CAF50?style=for-the-badge&logo=render&logoColor=white)](https://teamneotrix.onrender.com/)
+
+### 🛍️ ZYNC · AI-Powered Ecommerce
+
+Full-stack ecommerce application with AI-assisted shopping features, including a shopping assistant and style recommendations.
+
+**Stack:** React · Flask · PostgreSQL · scikit-learn · Groq API
+
+[![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pranjalhiray/ai.store) · [![Live Demo](https://img.shields.io/badge/Live_Demo-4CAF50?style=for-the-badge&logo=render&logoColor=white)](https://ai-store-1wcn.onrender.com/)
+
+### 🖥️ Automated PCB Defect Detection
+
+Visual inspection project for identifying PCB issues such as solder bridges, missing components, and misalignment.
+
+**Stack:** Python · OpenCV · Machine Learning
+
+### ✅ Serene · Task Manager
+
+A lightweight task-management application built with a simple, responsive web interface.
+
+**Stack:** HTML · CSS · JavaScript
+
+[![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pranjalhiray/Serene)
 
 ---
 
-## 💼 Work Experience
+## 💼 Experience
 
-```
-🏭  Mahindra CIE Automotive Ltd.     Project Intern     Nov 2024 – Apr 2025
-    ↳ Built AI/ML Nut Detection System on Raspberry Pi for live production line
-    ↳ Achieved high-accuracy real-time defect identification; project received R&D sponsorship
+**Project Intern · Mahindra CIE Automotive**  
+Worked on an industry vision-based nut detection system using computer vision and Raspberry Pi. The project was selected for continued R&D support.
 
-⚡  Siemens                           Intern             May – Jun 2024
-    ↳ Industrial automation, PLC programming & embedded system integration
-    ↳ Technical documentation and enterprise-scale process optimization
-```
+**Intern · Siemens**  
+Gained experience with industrial automation, PLC programming, and embedded systems.
 
 ---
 
-## 🏆 Achievements & Certifications
+## 🏆 Community & Recognition
 
-| 🥇 | Achievement |
-|:---:|:---|
-| 🏭 | **Company-Sponsored Project** — Mahindra CIE Automotive, selected for continued R&D |
-| 🥈 | **2nd Prize — Regional Hackathon** |
-| 📄 | **IJARSCT International Conference** — Idea prototype selected & published |
-| ☁️ | **Google Cloud Study Jam & Arcade** — Hands-on cloud training & achievement badges |
-| 🤖 | **IBM SkillBuild** — Certified in AI Fundamentals |
-| 🔌 | **Arduino Training Certification** — Embedded systems programming |
-| 🏆 | **Mahindra Nandi Skill Program** — Industry-recognized certification |
+- **Core Member**, Google Developer Groups (GDG)
+- **Contributor**, GirlScript Summer of Code 2026 · AI Agents Track
+- **Top Performer · Platinum**, GirlScript Summer of Code 2025
+- **2nd Prize**, regional-level hackathon
+- Nut detection project published at the **IJARSCT International Conference**
+- Training and credentials across Google Cloud, AI fundamentals, Arduino, and the Mahindra Nandi Skill Program
 
 ---
 
@@ -131,8 +124,8 @@ My flagship work — an **AI/ML-based Nut Detection System** deployed on Raspber
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Pranjalhiray&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranjalhiray&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Pranjalhiray&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9" height="165" alt="Pranjal's GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranjalhiray&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" height="165" alt="Most used programming languages" />
 
 </div>
 
@@ -148,17 +141,15 @@ My flagship work — an **AI/ML-based Nut Detection System** deployed on Raspber
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pranjal-hiray)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pranjalhiray7@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pranjalhiray)
-[![Live Project](https://img.shields.io/badge/ZYNC%20Live-4CAF50?style=for-the-badge&logo=render&logoColor=white)](https://ai-store-1wcn.onrender.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranjal-hiray/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pranjalhiray)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pranjalhiray7@gmail.com)
 
 </div>
-
----
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer" width="100%" />
 
 </div>
+
