@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title desc">
+  <title id="title">ZYNC project illustration</title>
+  <desc id="desc">Concept illustration showing product recommendations and an AI shopping assistant. Not a product screenshot.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101a29"/><stop offset="1" stop-color="#142d37"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+  </defs>
+  <rect width="1200" height="270" rx="20" fill="url(#bg)" stroke="#24444a"/>
+  <text x="44" y="64" fill="#5eead4" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2">03  /  FULL-STACK · APPLIED AI</text>
+  <text x="44" y="112" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700">ZYNC</text>
+  <text x="44" y="146" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="17">AI-assisted ecommerce prototype</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12">
+    <rect x="44" y="178" width="153" height="30" rx="15" fill="#18333b" stroke="#35606a"/><text x="64" y="198" fill="#c7f3ea">Recommendations</text>
+    <rect x="207" y="178" width="127" height="30" rx="15" fill="#18333b" stroke="#35606a"/><text x="229" y="198" fill="#c7f3ea">AI assistant</text>
+  </g>
+  <text x="44" y="239" fill="#87aaa9" font-family="Segoe UI, Arial, sans-serif" font-size="11" letter-spacing="1">CONTENT-BASED RECOMMENDER · GROQ / LLAMA INTEGRATION</text>
+  <g transform="translate(740 25)" font-family="Segoe UI, Arial, sans-serif">
+    <rect x="8" y="23" width="200" height="183" rx="14" fill="#0d1c26" stroke="#35606a"/>
+    <text x="27" y="51" fill="#a6c1c5" font-size="11" letter-spacing="1">RECOMMENDED FOR YOU</text>
+    <rect x="27" y="66" width="72" height="88" rx="9" fill="#233f4b"/>
+    <path d="M47 92L63 79L80 92L76 127H50Z" fill="#70b6bc" fill-opacity=".8"/>
+    <rect x="112" y="66" width="72" height="88" rx="9" fill="#3b384f"/>
+    <path d="M132 94L148 80L164 94L160 127H135Z" fill="#bc9fe8" fill-opacity=".8"/>
+    <text x="29" y="178" fill="#7f9ba3" font-size="10">RELATED ITEMS</text>
+    <path d="M229 70H354" stroke="url(#accent)" stroke-width="2" stroke-dasharray="5 6"/>
+    <circle cx="229" cy="70" r="5" fill="#5eead4"/><circle cx="354" cy="70" r="5" fill="#60a5fa"/>
+    <rect x="354" y="26" width="204" height="151" rx="14" fill="#0d1c26" stroke="#35606a"/>
+    <circle cx="378" cy="52" r="10" fill="#1c4650"/><path d="M374 52H382M378 48V56" stroke="#5eead4" stroke-width="1.5"/>
+    <text x="397" y="56" fill="#a6c1c5" font-size="11" letter-spacing="1">SHOPPING ASSISTANT</text>
+    <rect x="374" y="75" width="159" height="36" rx="10" fill="#1a303b"/>
+    <text x="387" y="98" fill="#d1e1e3" font-size="11">Find something like this</text>
+    <rect x="402" y="123" width="131" height="34" rx="10" fill="#164347"/>
+    <text x="415" y="144" fill="#b6eee2" font-size="11">Here are a few picks</text>
+    <text x="310" y="224" fill="#718e94" font-size="9" letter-spacing="1.5">CONCEPT ART · NOT A SCREENSHOT</text>
+  </g>
+</svg>
+
