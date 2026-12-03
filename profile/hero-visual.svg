@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title desc">
+  <title id="title">Pranjal Hiray — developer profile banner</title>
+  <desc id="desc">AI and machine learning, full-stack development, and data science. B.Tech IT student at Sinhgad Institutes, Pune.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#131b35"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#60a5fa"/><stop offset=".55" stop-color="#a78bfa"/><stop offset="1" stop-color="#5eead4"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#6d5dfc" stop-opacity=".34"/><stop offset="1" stop-color="#6d5dfc" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1280" height="340" rx="24" fill="url(#bg)"/>
+  <circle cx="1110" cy="60" r="280" fill="url(#glow)"/>
+  <path d="M0 300 C260 250 390 360 650 300 S1040 270 1280 310" fill="none" stroke="#273451" stroke-width="1"/>
+  <path d="M0 315 C280 265 420 370 710 310 S1080 280 1280 320" fill="none" stroke="#202c45" stroke-width="1"/>
+  <rect x="64" y="54" width="5" height="222" rx="3" fill="url(#accent)"/>
+  <text x="94" y="128" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="700">Pranjal Hiray</text>
+  <text x="96" y="174" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="20" letter-spacing="1.4">AI/ML DEVELOPER  ·  FULL-STACK DEVELOPER</text>
+  <text x="96" y="207" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="20" letter-spacing="1.4">DATA SCIENCE ENTHUSIAST</text>
+  <text x="96" y="249" fill="#8b9ab4" font-family="Segoe UI, Arial, sans-serif" font-size="16">B.Tech Information Technology  ·  Sinhgad Institutes, Pune</text>
+  <rect x="96" y="275" width="224" height="30" rx="15" fill="#1b2740" stroke="#344567"/>
+  <circle cx="113" cy="290" r="4" fill="#5eead4"/>
+  <text x="126" y="295" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="12" letter-spacing=".8">INTELLIGENT SYSTEMS, BUILT END TO END</text>
+  <g fill="none" stroke="url(#accent)" stroke-opacity=".65" stroke-width="1.6">
+    <path d="M870 116L970 80L1075 120L1163 72"/>
+    <path d="M870 116L930 208L1045 188L1145 236L1204 160"/>
+    <path d="M970 80L1045 188L1075 120L1204 160L1163 72"/>
+    <path d="M930 208L1000 270L1145 236"/>
+  </g>
+  <g fill="#0b1020" stroke="#91a9ff" stroke-width="2">
+    <circle cx="870" cy="116" r="10"/><circle cx="970" cy="80" r="8"/><circle cx="1075" cy="120" r="12"/>
+    <circle cx="1163" cy="72" r="7"/><circle cx="930" cy="208" r="8"/><circle cx="1045" cy="188" r="11"/>
+    <circle cx="1145" cy="236" r="9"/><circle cx="1204" cy="160" r="7"/><circle cx="1000" cy="270" r="6"/>
+  </g>
+  <g fill="#5eead4">
+    <circle cx="870" cy="116" r="3"/><circle cx="1075" cy="120" r="4"/><circle cx="1045" cy="188" r="3.5"/>
+    <circle cx="1145" cy="236" r="3"/><circle cx="1204" cy="160" r="2.5"/>
+  </g>
+  <text x="854" y="318" fill="#71819c" font-family="Segoe UI, Arial, sans-serif" font-size="10" letter-spacing="2">DATA  →  MODELS  →  USEFUL PRODUCTS</text>
+</svg>
+
