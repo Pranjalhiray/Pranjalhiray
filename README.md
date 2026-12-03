@@ -1,155 +1,175 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Pranjal%20Hiray&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20ML%20%7C%20Data%20Science%20%7C%20Full-Stack&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
+# Pranjal Hiray
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+useful+AI+and+ML+projects;Computer+Vision+%7C+Data+Science+%7C+Full-Stack;From+Python+and+Java+to+React+and+the+Edge)](https://git.io/typing-svg)
+**AI/ML Developer · Full-Stack Developer · Data Science Enthusiast**
+
+![AI, machine learning and computer vision](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=680&lines=Building+intelligent+applications;AI%2FML+%C2%B7+Computer+Vision+%C2%B7+Data+Science;Python+%C2%B7+Java+%C2%B7+Full-Stack+Development)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranjal-hiray/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Pranjalhiray)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:pranjalhiray7@gmail.com)
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch" />
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white" alt="OpenCV" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" />
 
 </div>
 
 ---
 
-## 👋 About Me
+## About Me
 
-I'm a **B.Tech Information Technology student** at **NBN Sinhgad Institute of Technology, Pune**, interested in **AI, machine learning, deep learning, and data science**. I enjoy building across the stack: from Python-based data and vision applications to web experiences with React.
+I’m a third-year **B.Tech Information Technology** student at **Sinhgad Institutes, Pune**. I build practical software across Python-based AI/ML and computer vision, data-driven applications, and full-stack web development. My project work ranges from brain-MRI research tools and synthetic transaction forensics to an AI-assisted ecommerce prototype.
 
-I've completed internships with **Mahindra CIE Automotive** and **Siemens**, and worked on an industry **vision-based nut detection system** using computer vision and edge hardware. I'm also a **Core Member of Google Developer Groups (GDG)** and enjoy learning and building with developer communities.
+I’ve had internship experience with **Mahindra CIE Automotive** and **Siemens**, including industrial exposure through a vision-based nut-detection project on Raspberry Pi. I’m interested in turning data and models into useful, understandable applications.
 
-- 🔭 Interested in: **AI/ML, data science, computer vision, and full-stack development**
-- 🧰 Main languages: **Python, Java, and C++**
-- 🌐 Web technologies: **React, JavaScript, HTML, CSS, and Tailwind CSS**
-- 📍 Pune, Maharashtra, India
+## Current Focus
 
----
+- Developing applied AI/ML and computer-vision projects from data and models through to an interface or API.
+- Exploring AI agents, deep learning, and edge inference.
+- Building full-stack applications with Python and modern web technologies.
 
-## 🛠️ Skills & Tools
+## Technical Skills
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+### Technologies I Have Used
 
-### Web & Backend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+These technologies appear in my public project code and configuration, or in the industry project experience described on my profile. Listing them reflects hands-on project use, not a claim of equal depth across every tool.
 
-### AI, Machine Learning & Data
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-2563EB?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-7C3AED?style=for-the-badge)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge)
-![LightGBM](https://img.shields.io/badge/LightGBM-2E8B57?style=for-the-badge)
+- **Programming Languages:** Python, Java, C++, JavaScript, TypeScript, SQL; Dart in a Flutter authentication contribution to a forked project. HTML and CSS for web interfaces.
+- **Frontend Development:** React, Vite, Tailwind CSS, Thymeleaf, Flutter, and vanilla HTML/CSS/JavaScript.
+- **Backend Development:** FastAPI, Flask, Spring Boot, and Node.js/Express in a scoped contribution to a fork.
+- **Artificial Intelligence:** Groq API with Llama 3.3 for an ecommerce assistant integration.
+- **Machine Learning:** scikit-learn, K-nearest neighbors, content-based recommendations, cosine similarity, XGBoost, and LightGBM.
+- **Deep Learning:** PyTorch, Torchvision, MobileNetV3, and Attention U-Net.
+- **Computer Vision:** OpenCV in the industrial nut-detection work described on my profile; Pillow and NiBabel in NEURO/LAB.
+- **Data Science & Analytics:** pandas, NumPy, SciPy, NetworkX, DuckDB, SHAP, and joblib.
+- **Data Visualization:** Chart.js, Cytoscape.js, Recharts, and Streamlit.
+- **Databases:** PostgreSQL, MySQL, and DuckDB.
+- **Cloud & Deployment:** Render, Vercel, Streamlit Community Cloud, and Docker-based deployment.
+- **Developer Tools:** Git, GitHub, Vite, Maven, Docker, and Prisma in the fork contribution.
+- **Operating Systems:** Windows and Linux-based project/deployment environments.
 
-### Databases, Hardware & Developer Tools
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+### Technologies I Am Currently Learning / Exploring
 
----
+AI agent design, deeper learning workflows for computer vision, TensorFlow Lite and edge inference, and reliable evaluation of data-driven systems. These are learning areas; they are not presented above as established project implementations.
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🔩 Vision-Based Nut Detection System · Industry Project
+### 01 · NEURO/LAB — Brain MRI Research Workstation
 
-Computer-vision system developed for industrial nut detection and quality inspection. It uses a camera, image processing, and edge hardware to identify objects in real time.
+A research and education prototype for exploring brain-MRI classification and segmentation. It includes a classifier for glioma, meningioma, pituitary and no-tumor categories, a separate segmentation model, Grad-CAM visualizations, and a downloadable summary report. It is **not a clinical diagnostic tool**.
 
-**Stack:** Python · OpenCV · TensorFlow Lite · Raspberry Pi
+**Implemented with:** React, TypeScript, Vite, FastAPI, PyTorch, Torchvision, Pillow, NiBabel, ReportLab, and Docker.
 
-### 🔍 AI-Powered Bitcoin Transaction Forensics · TeamNEOTRIX
+[Repository](https://github.com/Pranjalhiray/NEURO-LAB) · [Live demo](https://neurolab-full.onrender.com)
 
-Team project for **Smart India Hackathon 2026**: an investigation dashboard that analyzes synthetic transaction and network data with graph analysis, anomaly signals, and machine-learning models. Includes a React dashboard and FastAPI service.
+### 02 · Bitcoin Transaction Forensics — TeamNEOTRIX
 
-**Stack:** Python · FastAPI · React · TypeScript · Tailwind CSS · scikit-learn · NetworkX · Docker
+A Smart India Hackathon 2026 team prototype for investigating **synthetic** Bitcoin transaction and network data. It ingests structured files, builds transaction and wallet graph views, surfaces anomaly signals, and presents investigation leads in a dashboard. It does not monitor the live Bitcoin network; its signals are for investigation support, not proof of illicit activity.
 
-[![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pranjalhiray/TeamNEOTRIX) · [![Live Demo](https://img.shields.io/badge/Live_Demo-4CAF50?style=for-the-badge&logo=render&logoColor=white)](https://teamneotrix.onrender.com/)
+**Implemented with:** Python, FastAPI, pandas, NumPy, SciPy, scikit-learn, XGBoost, LightGBM, NetworkX, DuckDB, SHAP, React, TypeScript, Tailwind CSS, Chart.js, Cytoscape.js, and Docker.
 
-### 🛍️ ZYNC · AI-Powered Ecommerce
+[Repository](https://github.com/Pranjalhiray/TeamNEOTRIX) · [Live demo](https://teamneotrix.onrender.com/)
 
-Full-stack ecommerce application with AI-assisted shopping features, including a shopping assistant and style recommendations.
+### 03 · ZYNC — AI-Assisted Ecommerce
 
-**Stack:** React · Flask · PostgreSQL · scikit-learn · Groq API
+A full-stack ecommerce prototype combining a Groq-hosted Llama shopping assistant with product recommendations. The recommender uses a content-based approach with cosine similarity.
 
-[![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pranjalhiray/ai.store) · [![Live Demo](https://img.shields.io/badge/Live_Demo-4CAF50?style=for-the-badge&logo=render&logoColor=white)](https://ai-store-1wcn.onrender.com/)
+**Implemented with:** React, Flask, Python, PostgreSQL, scikit-learn, pandas, NumPy, Recharts, and the Groq API.
 
-### 🖥️ Automated PCB Defect Detection
+[Repository](https://github.com/Pranjalhiray/ai.store) · [Live demo](https://ai-store-1wcn.onrender.com/)
 
-Visual inspection project for identifying PCB issues such as solder bridges, missing components, and misalignment.
+### 04 · ID Card Generator
 
-**Stack:** Python · OpenCV · Machine Learning
+A Java web application for user registration and authentication, admin approval, and PDF ID-card generation.
 
-### ✅ Serene · Task Manager
+**Implemented with:** Java, Spring Boot, Thymeleaf, Spring Security, Spring Data JPA, MySQL, Maven, and iText.
 
-A lightweight task-management application built with a simple, responsive web interface.
+[Repository](https://github.com/Pranjalhiray/ID-Card-Generator)
 
-**Stack:** HTML · CSS · JavaScript
+### 05 · Pulse-Sense
 
-[![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pranjalhiray/Serene)
+A Streamlit application that uses a KNN model to estimate heart-disease risk from user-entered data. It is an **educational demo, not a medical tool**; the repository does not publish model-evaluation metrics.
 
----
+**Implemented with:** Python, Streamlit, scikit-learn, pandas, NumPy, and joblib.
 
-## 💼 Experience
+[Repository](https://github.com/Pranjalhiray/Pulse-Sense) · [Live demo](https://pulse-sense-pranjal-hiray.streamlit.app/)
+
+Also on GitHub: [Serene](https://github.com/Pranjalhiray/Serene), a lightweight task-management app built with HTML, CSS, and JavaScript.
+
+### Additional Contribution
+
+In a [fork of a Google Solution Challenge civic-response app](https://github.com/Pranjalhiray/google_solution_challenge26_veg_biryani), I added phone/OTP authentication flows in Flutter and related user-sync/schema changes in the Node.js/Prisma backend. The repository is a fork, so I’m highlighting my contribution rather than claiming the full platform as my own.
+
+## Professional Experience
 
 **Project Intern · Mahindra CIE Automotive**  
-Worked on an industry vision-based nut detection system using computer vision and Raspberry Pi. The project was selected for continued R&D support.
+Contributed to an industrial computer-vision nut-detection project using Raspberry Pi. The implementation repository is not public.
 
 **Intern · Siemens**  
-Gained experience with industrial automation, PLC programming, and embedded systems.
+Internship experience with Siemens.
+
+## Achievements & Activities
+
+- **GirlScript Summer of Code 2025:** Platinum Top Performer.
+- **GirlScript Summer of Code 2026:** Contributor in the AI Agents track.
+- **Google Developer Groups:** Core Member.
+
+## Certifications & Training
+
+- **Google Cloud Skills Boost:** Analyze Speech and Language with Google APIs; Build a Website on Google Cloud; The Basics of Google Cloud Compute.
+- **Mahindra Pride Classroom:** Employability Skill Training.
+- **Arduino Training Program.**
+- **IJARSCT conference credential:** listed on my LinkedIn profile; publication details are not linked there.
+
+## Education & Coursework
+
+**Bachelor of Technology (B.Tech), Information Technology Engineering**  
+Sinhgad Institutes, Pune · Third Year
+
+Relevant coursework: Data Structures and Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Computer Networks, Artificial Intelligence, Machine Learning, and Software Engineering.
+
+## Areas of Interest
+
+Applied AI, machine learning, deep learning, computer vision, data science and analytics, AI agents, intelligent systems, and full-stack product development.
+
+## GitHub Statistics
+
+The included GitHub Actions workflow writes these SVG cards into the repository. Its first run starts when the workflow is added; after that it refreshes them daily, or on demand from the Actions tab, using public GitHub activity.
+
+<p align="center">
+  <img src="./profile/github-stats.svg" height="165" alt="GitHub profile statistics" />
+  <img src="./profile/top-languages.svg" height="165" alt="Top languages in public repositories" />
+</p>
+
+<p align="center">
+  <img src="./profile/streak.svg" height="165" alt="GitHub contribution streak" />
+</p>
+
+## Contribution Activity
+
+![Contribution activity graph](https://github-act-graph.rodriaum.com/graph?username=Pranjalhiray&theme=github-dark&hide_border=true&area=true&bg_color=0d1117&line=58a6ff&point=58a6ff)
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/contribution-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/contribution-snake.svg" />
+    <img src="./profile/contribution-snake.svg" alt="Animation of a snake moving through my GitHub contribution calendar" />
+  </picture>
+</p>
+
+## Connect With Me
+
+- **LinkedIn:** [linkedin.com/in/pranjal-hiray](https://www.linkedin.com/in/pranjal-hiray/)
+- **Email:** [pranjalhiray7@gmail.com](mailto:pranjalhiray7@gmail.com)
+- **GitHub:** [github.com/Pranjalhiray](https://github.com/Pranjalhiray)
 
 ---
 
-## 🏆 Community & Recognition
-
-- **Core Member**, Google Developer Groups (GDG)
-- **Contributor**, GirlScript Summer of Code 2026 · AI Agents Track
-- **Top Performer · Platinum**, GirlScript Summer of Code 2025
-- **2nd Prize**, regional-level hackathon
-- Nut detection project published at the **IJARSCT International Conference**
-- Training and credentials across Google Cloud, AI fundamentals, Arduino, and the Mahindra Nandi Skill Program
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Pranjalhiray&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9" height="165" alt="Pranjal's GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranjalhiray&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" height="165" alt="Most used programming languages" />
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Pranjalhiray&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa)](https://git.io/streak-stats)
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranjal-hiray/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pranjalhiray)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pranjalhiray7@gmail.com)
-
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer" width="100%" />
-
-</div>
 
